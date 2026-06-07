@@ -5,7 +5,7 @@ Generated from `higgsfield model list` and `higgsfield model get <job_set_type>`
 The `--prompt` flag is required by every model. Media inputs (`--image`, `--start-image`, `--end-image`, `--video`, `--audio`) accept either a UUID (upload id or previous job id) or a local file path; paths are auto-uploaded.
 
 
-## Image (18)
+## Image (19)
 
 ### cinematic_studio_2_5 — Cinematic Studio 2.5
 

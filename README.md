@@ -137,7 +137,7 @@ higgsfield generate create text2image_soul_v2 \
 
 30+ image and video models. Per-model parameters, defaults, and enums: [MODELS.md](./MODELS.md). Live catalog: `higgsfield model list`.
 
-### Image (18)
+### Image (19)
 
 | job_set_type | name |
 |---|---|
@@ -159,6 +159,7 @@ higgsfield generate create text2image_soul_v2 \
 | `soul_cinematic` | Soul Cinematic |
 | `soul_location` | Soul Location |
 | `marketing_studio_image` | Marketing Studio Image |
+| `dtc_ads` | DTC Ads Engine |
 
 ### Video (17)
 
